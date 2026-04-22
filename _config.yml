@@ -1,120 +1,194 @@
 # Site
-repository: sproogen/resume-theme
+repository: haidervirk/haidervirk.github.io
 favicon: images/favicon.ico
 
 # Content configuration version
 version: 2
 
 # Personal info
-name: Brett Harris
-title: Senior Network System Administrator
-email: brett.h@email.co.uk
-website: www.github.com/sproogen/resume-theme
+name: Haider Abbas Virk
+title: CS Student @ LUMS | AI/ML Engineer | Automation Specialist
+email: virkhaiderabbas@gmail.com
+website: www.github.com/haidervirk
 
 # Dark Mode (true/false/never)
-darkmode: false
+darkmode: true
 
 # Social links
-twitter_username: facespics
-github_username:  sproogen
-# stackoverflow_username: "00000001"
-# dribbble_username: jekyll
-# facebook_username: jekyll
-# flickr_username: jekyll
-instagram_username: jameswgrant
-linkedin_username: jameswgrant
-# xing_username: jekyll
-# pinterest_username: jekyll
-youtube_username: globalmtb
-# googleplus_username: +jekyll
-# orcid_username: 0000-0000-0000-0000
+twitter_username: 
+github_username: haidervirk
+instagram_username: 
+linkedin_username: haider-abbas-virk
+youtube_username: 
 
 # Additional icon links
 additional_links:
-- title: itsgoingto.be
-  icon: fas fa-globe
-  url: https://www.itsgoingto.be
-# - title: another link
-#   icon: font awesome brand icon name (eg. fab fa-twitter) (https://fontawesome.com/icons?d=gallery&m=free)
-#   url: Link url (eg. https://google.com)
-
-# Google Analytics and Tag Manager
-# Using more than one of these may cause issues with reporting
-# gtm: "GTM-0000000"
-# gtag: "UA-00000000-0"
-# google_analytics: "UA-00000000-0"
+- title: GitHub
+  icon: fab fa-github
+  url: https://github.com/haidervirk
+- title: LinkedIn
+  icon: fab fa-linkedin
+  url: https://linkedin.com/in/haider-abbas-virk
+- title: Email
+  icon: fas fa-envelope
+  url: mailto:virkhaiderabbas@gmail.com
 
 # About Section
-# about_title: About Me
 about_profile_image: images/profile.jpg
-about_content: | # this will include new lines to allow paragraphs
-  Hi, my name's Brett and I'm a senior network system administrator. As well as administrating systems I also have experience making software and web apps. I have worked at a number of companies gaining teamwork and leadership skills.
+about_content: | 
+  **AI Engineering & Full-Stack Automation**
+  
+  Computer Science student at LUMS with hands-on experience in **Machine Learning, Computer Vision, and Generative AI**. Built production-grade automation workflows (n8n + HubSpot) for international clients, reducing manual ops by 40%. Developed **Flutter mobile app + SQL analytics pipelines** for Pakistan's government education sector, serving 10+ school districts. Currently building an **AI-powered dynamic interviewer** using Next.js with CI/CD pipelines.
 
-  I am most skilled in: <mark>AWS</mark> and <mark>Eating Pizza</mark>
+  I am most skilled in: <mark>PyTorch</mark>, <mark>Computer Vision</mark>, <mark>n8n Automation</mark>, and <mark>Full-Stack Development</mark>
 
 content:
-  - title: Projects # Title for the section
-    layout: list # Type of content section (list/text)
+  - title: Experience
+    layout: list
+    content:
+      - layout: left
+        title: Bazech
+        link: 
+        sub_title: AI Automation & CRM Intern
+        caption: Apr 2025 - May 2025 | Remote
+        quote: >
+          Engineered automation workflows for international clients
+        description: |
+          - Engineered n8n automation workflows for international clients, reducing manual operations by 40%
+          - Integrated HubSpot CRM to optimize client communication workflows and data management
+          - Implemented data processing pipelines for client analytics and reporting
+
+      - layout: left
+        title: Genols Technologies LLC
+        link: 
+        sub_title: Automation & Growth Associate
+        caption: May 2025 | Lahore, Pakistan
+        quote: >
+          Designed and deployed automation systems for client onboarding
+        description: |
+          - Designed and deployed n8n automation systems for client onboarding and communication pipelines
+          - Developed lead generation algorithms and prospect identification systems for software services
+          - Collaborated on technical proposal development for international software projects
+
+      - layout: left
+        title: PMIU-PERSP, Government of Punjab
+        link: 
+        sub_title: Flutter & Data Analysis Intern
+        caption: Jun 2024 - Aug 2024 | Lahore, Pakistan
+        quote: >
+          Developed mobile app and analytics pipelines for education sector
+        description: |
+          - Developed Flutter mobile application for educational data visualization and policy analysis
+          - Built SQL-based analytics pipelines and dashboards for 10+ school districts
+          - Engineered data processing systems for government education datasets
+
+      - layout: left
+        title: National Institute of Technology
+        link: 
+        sub_title: Sales And Marketing Specialist
+        caption: Jun 2025 - Aug 2025 | Lahore, Pakistan
+        quote: >
+          Managed admissions and recruitment systems
+        description: |
+          - Managed admissions system using HubSpot CRM, processing 50+ applications and applicant data
+          - Implemented outreach systems for student recruitment and engagement tracking
+
+  - title: Projects
+    layout: list
     content:
       - layout: top-middle
-        title: Super awesome project
-        link: github.com/sproogen
-        # link_text: Project Website
+        title: AI Dynamic Interviewer (Final Year Project)
+        link: 
         additional_links:
-          - title:  sproogen/modern-resume-theme
+          - title: GitHub Repo
             icon: fab fa-github
-            url: github.com/sproogen/modern-resume-theme
-          # - title:  Github page for project (eg. sproogen/modern-resume-theme)
-          #   icon: fab fa-github
-          #   url: Link to project (eg. sproogen.github.io/modern-resume-theme)
+            url: 
         quote: >
-          This is probably one of the greatest apps ever created, if you don't agree you're probably wrong.
-        description: | # this will include new lines to allow paragraphs
-          I started this project as a way if learning <mark>React</mark> and it has since grown into a fully fledged app. I have learned many skills through this and been I'm very proud of having this in my portfolio. If you don't have a project as awesome as this I would advise you make one.
+          Smart, adaptive interview preparation that learns from you
+        description: |
+          - Built an AI-powered interviewer using **Next.js 14** with PostgreSQL and Prisma
+          - Implemented **dynamic question selection** using database + scoring mechanism
+          - Supports **coding challenges, HR behavioral, and technical screening** rounds
+          - Full **CI/CD pipeline** with GitHub Actions for automated testing and deployment
 
-  - title: Experience # Title for the section
-    layout: list # Type of content section (list/text)
+      - layout: top-middle
+        title: Fire Detection System
+        link: 
+        additional_links:
+          - title: GitHub Repo
+            icon: fab fa-github
+            url: 
+        quote: >
+          YOLOv8 + CLIP for wildfire detection
+        description: |
+          - Implemented computer vision pipeline combining YOLOv8 object detection with CLIP zero-shot classification
+          - Achieved **92% accuracy** on wildfire detection across synthetic and real-world datasets
+          - Tech stack: PyTorch, OpenCV
+
+      - layout: top-middle
+        title: Brain Tumor Detection
+        link: 
+        additional_links:
+          - title: GitHub Repo
+            icon: fab fa-github
+            url: 
+        quote: >
+          CNN architecture for MRI classification
+        description: |
+          - Designed CNN architecture for MRI classification achieving **91% diagnostic accuracy**
+          - Built preprocessing pipeline for DICOM medical images with data augmentation techniques
+          - Tech stack: PyTorch, Medical Imaging
+
+      - layout: top-middle
+        title: Generative AI Toolkit
+        link: 
+        additional_links:
+          - title: GitHub Repo
+            icon: fab fa-github
+            url: 
+        quote: >
+          NLP models and efficient AI training
+        description: |
+          - Implemented NLP models including Word2Vec and LSTM embeddings for text generation
+          - Explored model optimization with **LoRA, SMOL, and DOP** for efficient AI training
+          - Tech stack: Python, PyTorch
+
+  - title: Education
+    layout: list
     content:
       - layout: left
-        title: The Boring Company
-        link: boringcompany.com
-        # link_text: boringcompany.com
-        sub_title: Senior Network System Administrator
-        caption: November 2017 - Present
+        title: Lahore University of Management Sciences (LUMS)
+        caption: Expected May 2026
+        sub_title: B.S. Computer Science
         quote: >
-          Solving 21st century problems by diging holes and making game changing products like the *not a flamethrower*
-        description: | # this will include new lines to allow paragraphs
-            Every company needs its networks properly administered and The Boring Compay is no exception. Digging holes is hard and I play my part making sure the whole company stays connected. I lead a team of 5 people and enjoy driving the company to try new technologies.
+          Lahore, Pakistan
+        description: |
+          **Relevant Coursework:** Machine Learning, Deep Learning, Generative AI, Databases, AI Systems
 
-  - title: Education # Title for the section
-    layout: list # Type of content section (list/text)
-    content:
-      - layout: left
-        title: Harvard University
-        caption: 2010 - 2013
-        sub_title: BSc Computer Science
-        quote: >
-          Established in 1636, Harvard is the oldest higher education institution in the United States, and is widely regarded in terms of its influence, reputation, and academic pedigree as a leading university in not just the US but also the world.
-        description: | # this will include new lines to allow paragraphs
-          During my time at Harvard I learnt most of my key skills that have I have taken through my career such as teamwork and working to tight deadlines. I thouroughly enjoyed my time as university and learnt a lot about a healthy work life balance.
-
-          I spent a lot of my free time as a committee member of the *Harvard Mountaineering Club* taking on roles such as *Trip Secretary* and *Vice-President*.
+  - title: Technical Skills
+    layout: text
+    content: |
+      **Languages:** Python, JavaScript/TypeScript, SQL, Dart, C++, Haskell
+      
+      **ML/AI:** PyTorch, TensorFlow, YOLOv8, CLIP, CNNs, GANs, LoRA, Autoencoders
+      
+      **Frameworks:** Flutter, React, Node.js, Django, FastAPI, Next.js
+      
+      **Systems & Tools:** n8n, Docker, Git, HubSpot, MongoDB, PostgreSQL, Prisma
+      
+      **Areas:** Computer Vision, NLP, Generative AI, Full-Stack Development, Automation, CI/CD
 
   - title: A Little More About Me
     layout: text
-    content: | # this will include new lines to allow paragraphs
-      Alongside my interests in networks and software engineering some of my other interests and hobbies are:
-      - Rock climbing
-      - Gaming
-      - Knitting
-      - [Becoming a ninja](https://www.youtube.com/watch?v=vtg4o__aRMg)
-
-      Look at this cool image  
-      ![Trees](/modern-resume-theme/images/landscape-trees.jpg "Trees")
+    content: |
+      Alongside my interests in AI and software engineering, some of my other interests and hobbies are:
+      - Contributing to open-source projects
+      - Exploring new AI research papers
+      - Building automation tools
+      - [Check out my GitHub](https://github.com/haidervirk)
 
 # Footer
-footer_show_references: true
-# references_title: References on request (Override references text)
+footer_show_references: false
 
 # Build settings
 remote_theme: sproogen/resume-theme
